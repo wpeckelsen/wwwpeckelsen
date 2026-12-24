@@ -28,6 +28,6 @@ Use its original Markdown body, title, preview text and publication date. Add an
 
 ## Run locally
 
-Use Node.js 22.13 or newer. Install dependencies with `npm ci`, start the local site with `npm run dev`, and open `http://localhost:3000`. Run `npm test`, `npm run lint`, and `npm run build` to check a change. Use `npm start` to serve the production build.
+Use Node.js 26. Install dependencies with `npm ci`, start the local site with `npm run dev`, and open `http://localhost:3000`. Run `npm test`, `npm run lint`, and `npm run build` to check a change. Use `npm start` to serve the production build.
 
 The primary domain used for canonical links, RSS and social previews is in `lib/site.mjs`.
